@@ -1,0 +1,6 @@
+node_modules
+dist
+.signal-ai.json
+.env
+.DS_Store
+*.log
